@@ -1,7 +1,18 @@
 {
-    "version":  "0.0.0.4",
-    "build":  4,
-    "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/v0.0.0.4/Tripoint-City.apk",
-    "notes":  "Promote pre -\u003e beta",
+    "version":  "0.0.0.1",
+    "build":  1,
+    "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/v0.0.0.1/Tripoint-City-32bit.apk",
+    "sha256":  "a0ee79a03582f3c1c6ce2c08ed9f95d0c66dc3a25680b4b32e773f5f342e0b60",
+    "abis":  {
+                 "armeabi-v7a":  {
+                                     "sha256":  "a0ee79a03582f3c1c6ce2c08ed9f95d0c66dc3a25680b4b32e773f5f342e0b60",
+                                     "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/v0.0.0.1/Tripoint-City-32bit.apk"
+                                 },
+                 "arm64-v8a":  {
+                                   "sha256":  "ca011826b02aa91654f6b09ab8d3934e8084afe9f07eee028685fb87f257248d",
+                                   "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/v0.0.0.1/Tripoint-City-64bit.apk"
+                               }
+             },
+    "notes":  "Launcher Rust beta: unduhan lebih cepat, cek file lebih cepat, tampilan lebih mulus.",
     "force":  true
 }
