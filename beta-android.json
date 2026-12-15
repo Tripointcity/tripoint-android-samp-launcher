@@ -1,16 +1,16 @@
 {
-    "version":  "0.0.0.4",
-    "build":  4,
-    "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/v0.0.0.4/Tripoint-City-32bit.apk",
-    "sha256":  "a4b20436ef501004cb03761fd2633e50768bbab1a750a836bdc376c6aa77370a",
+    "version":  "0.0.0.5",
+    "build":  5,
+    "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/v0.0.0.5/Tripoint-City-32bit.apk",
+    "sha256":  "fa05e359fcf880f65028e7170a0498c026ad32628b960fafc30dbe2a483ce6a2",
     "abis":  {
                  "armeabi-v7a":  {
-                                     "sha256":  "a4b20436ef501004cb03761fd2633e50768bbab1a750a836bdc376c6aa77370a",
-                                     "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/v0.0.0.4/Tripoint-City-32bit.apk"
+                                     "sha256":  "fa05e359fcf880f65028e7170a0498c026ad32628b960fafc30dbe2a483ce6a2",
+                                     "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/v0.0.0.5/Tripoint-City-32bit.apk"
                                  },
                  "arm64-v8a":  {
-                                   "sha256":  "fae3448e293b72d3b84bdb63d244edf13910f0f4176d14717f55c14a347dd398",
-                                   "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/v0.0.0.4/Tripoint-City-64bit.apk"
+                                   "sha256":  "48c14e0e9bb4c92d3b2b39a70ec77394b6a8bdd3c6dc97347167dbceb8a6853c",
+                                   "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/v0.0.0.5/Tripoint-City-64bit.apk"
                                }
              },
     "notes":  "Launcher update",
