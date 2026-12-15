@@ -1,0 +1,14 @@
+{
+    "pre":  {
+                "open":  false,
+                "message":  "Sesi pre tidak ada."
+            },
+    "beta":  {
+                 "open":  true,
+                 "message":  ""
+             },
+    "release":  {
+                    "open":  false,
+                    "message":  "Sesi release belum dibuka."
+                }
+}
