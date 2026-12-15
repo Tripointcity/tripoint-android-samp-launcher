@@ -1,18 +1,18 @@
 {
-    "version":  "0.0.0.3",
-    "build":  3,
-    "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/v0.0.0.3/Tripoint-City-32bit.apk",
-    "sha256":  "e4ba144b874bc0d70c62b223b18b6751efc8cf4955e2b1b6354b064c87e8c2f5",
+    "version":  "0.0.0.4",
+    "build":  4,
+    "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/v0.0.0.4/Tripoint-City-32bit.apk",
+    "sha256":  "a4b20436ef501004cb03761fd2633e50768bbab1a750a836bdc376c6aa77370a",
     "abis":  {
                  "armeabi-v7a":  {
-                                     "sha256":  "e4ba144b874bc0d70c62b223b18b6751efc8cf4955e2b1b6354b064c87e8c2f5",
-                                     "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/v0.0.0.3/Tripoint-City-32bit.apk"
+                                     "sha256":  "a4b20436ef501004cb03761fd2633e50768bbab1a750a836bdc376c6aa77370a",
+                                     "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/v0.0.0.4/Tripoint-City-32bit.apk"
                                  },
                  "arm64-v8a":  {
-                                   "sha256":  "ec03be09f228e85d207814984ff710f0f5b3b1132a9f63acf06ff9161fe52cc9",
-                                   "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/v0.0.0.3/Tripoint-City-64bit.apk"
+                                   "sha256":  "fae3448e293b72d3b84bdb63d244edf13910f0f4176d14717f55c14a347dd398",
+                                   "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/v0.0.0.4/Tripoint-City-64bit.apk"
                                }
              },
-    "notes":  "Perbaikan update Android, progress unduhan, dialog update wajib, ikon dan nama app",
+    "notes":  "Launcher update",
     "force":  true
 }
