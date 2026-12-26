@@ -1,6 +1,6 @@
 {
     "pre":  {
-                "open":  false,
+                "open":  true,
                 "message":  "Sesi pre tidak ada."
             },
     "beta":  {
