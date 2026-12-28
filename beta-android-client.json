@@ -1,10 +1,10 @@
 {
-    "version":  "0.0.0.37",
-    "build":  37,
-    "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/client-v0.0.0.37/Tripoint-City.apk",
-    "sha256":  "32e08f3405410159b4bc259cda458b418d7e6e6c02b3a75f8cc153d0a9035910",
-    "size":  114676769,
-    "notes":  "Konfirmasi Are you sure sebelum keluar akun, ganti kata sandi, dan batal unduh",
+    "version":  "0.0.0.38",
+    "build":  38,
+    "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/client-v0.0.0.38/Tripoint-City.apk",
+    "sha256":  "9b6da7ac53a831d2b90298ca52cc5fc6231d8c397992767856a73b771738966c",
+    "size":  114573393,
+    "notes":  "Android cukup sekali Play, titik sandi diperkecil, teks tab masuk pas di tengah",
     "force":  true,
-    "signature":  "2f98165f78095239ca17393fbd3444069b30f41cb76cb2b1f713cc0fee965c4caa17a3d66aea3888a88255a30d28df43a3281d6a2fa75f53d615f382a383e537"
+    "signature":  "1ad05d1d5d7e04701d96f2532a98dfa1046c43e2e24c579d77c723a8a8f2c130366452726c44ff4f525e031477956fc474498dea5f5c5ef7f7d763e2218fa517"
 }
