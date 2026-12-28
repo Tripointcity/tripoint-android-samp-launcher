@@ -1,10 +1,10 @@
 {
-    "version":  "0.0.0.35",
-    "build":  35,
-    "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/client-v0.0.0.35/Tripoint-City.apk",
-    "sha256":  "b11601491ef170a7d13eb05606a3c42c8a38e82f89bfd098790d320fad527349",
-    "size":  114738753,
-    "notes":  "- Loading baru: persen dan \"Loading\" di kanan bawah, bar penuh\n- Layar masuk disamakan dengan Home\n- Judul dan menu berbahasa Inggris, keterangan tetap Indonesia\n- Deskripsi kartu Hub terbaca utuh",
+    "version":  "0.0.0.36",
+    "build":  36,
+    "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/client-v0.0.0.36/Tripoint-City.apk",
+    "sha256":  "6bdf13b472a7e8b46031a5c7976382232d2d20aae7e108131414f6f2afb8715e",
+    "size":  114557293,
+    "notes":  "Panel update dan download data lebih rapi, unduhan macet dilanjutkan otomatis, toggle baru",
     "force":  true,
-    "signature":  "4edbec61b5fc7c37919eaa5bac18f2816b0def26bd6b5e31781251c39c9e5a55aeb77fc5bb9cd02be6f14cf114d0f572f478e67880f7a5382e1c47e1ba0ff39b"
+    "signature":  "8b7503c69c57a259eb12e751f40cce577f6bc1aee730b4dc1f70497cf8d647dc094c95f52c067d89a56df5856a20816811d543d8859ee2b47af597b9c5ddc7f2"
 }
