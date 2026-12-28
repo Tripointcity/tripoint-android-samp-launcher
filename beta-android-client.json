@@ -1,10 +1,10 @@
 {
-    "version":  "0.0.0.38",
-    "build":  38,
-    "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/client-v0.0.0.38/Tripoint-City.apk",
-    "sha256":  "9b6da7ac53a831d2b90298ca52cc5fc6231d8c397992767856a73b771738966c",
-    "size":  114573393,
-    "notes":  "Android cukup sekali Play, titik sandi diperkecil, teks tab masuk pas di tengah",
+    "version":  "0.0.0.1",
+    "build":  1,
+    "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/client-v0.0.0.1/Tripoint-City.apk",
+    "sha256":  "80998f30bac2bd3f6f13fe3faa1b5a8e61ddbc873d70c768adc1666e378b5604",
+    "size":  72352417,
+    "notes":  "Data diunduh terkompresi, RoSA + Proper Fixes, login Android 64-bit diperbaiki",
     "force":  true,
-    "signature":  "1ad05d1d5d7e04701d96f2532a98dfa1046c43e2e24c579d77c723a8a8f2c130366452726c44ff4f525e031477956fc474498dea5f5c5ef7f7d763e2218fa517"
+    "signature":  "aa6a1d61a8199a9f1898872f07889ff8045a0e55c3bc4c2a2c0463025d399ea8e100d8ce478257e4c2a54a21c3b8841d0a52694d91b158b03d6efc4cd4c03265"
 }
