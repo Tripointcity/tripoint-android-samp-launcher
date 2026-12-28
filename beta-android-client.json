@@ -1,10 +1,10 @@
 {
-    "version":  "0.0.0.36",
-    "build":  36,
-    "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/client-v0.0.0.36/Tripoint-City.apk",
-    "sha256":  "6bdf13b472a7e8b46031a5c7976382232d2d20aae7e108131414f6f2afb8715e",
-    "size":  114557293,
-    "notes":  "Panel update dan download data lebih rapi, unduhan macet dilanjutkan otomatis, toggle baru",
+    "version":  "0.0.0.37",
+    "build":  37,
+    "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/client-v0.0.0.37/Tripoint-City.apk",
+    "sha256":  "32e08f3405410159b4bc259cda458b418d7e6e6c02b3a75f8cc153d0a9035910",
+    "size":  114676769,
+    "notes":  "Konfirmasi Are you sure sebelum keluar akun, ganti kata sandi, dan batal unduh",
     "force":  true,
-    "signature":  "8b7503c69c57a259eb12e751f40cce577f6bc1aee730b4dc1f70497cf8d647dc094c95f52c067d89a56df5856a20816811d543d8859ee2b47af597b9c5ddc7f2"
+    "signature":  "2f98165f78095239ca17393fbd3444069b30f41cb76cb2b1f713cc0fee965c4caa17a3d66aea3888a88255a30d28df43a3281d6a2fa75f53d615f382a383e537"
 }
