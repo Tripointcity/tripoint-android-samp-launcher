@@ -1,10 +1,10 @@
 {
-    "version":  "0.0.0.3",
-    "build":  3,
-    "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/client-v0.0.0.3/Tripoint-City.apk",
-    "sha256":  "8394c0b0ed3ecd88c508fd41b5a1f3c1e95cbe8e4103a5897c5279eff2853f6f",
-    "size":  81017249,
-    "notes":  "Judul tidak pecah lagi, launcher lebih lebar, layar loading bertahan sampai masuk kota, tombol HP disembunyikan saat loading",
+    "version":  "0.0.0.4",
+    "build":  4,
+    "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/client-v0.0.0.4/Tripoint-City.apk",
+    "sha256":  "769332a74789ff600eb5dcf157fcdb82f88ba01f328cc980e9fd26626285888c",
+    "size":  81045997,
+    "notes":  "Ruangan karakter muncul lengkap, tidak macet lagi saat alt-tab, layar loading bertahan sampai ruangan siap, menu mengisi layar besar",
     "force":  true,
-    "signature":  "8333105f28d8f81d5cb59c87e413d4c157c56ac2fa3257ce0477662dc2c3d733ef1f5a8c8919c525a72a3a2f13bc3e21e50870aa1d7eadebe7f524da826b5158"
+    "signature":  "d6f89b83bc4b7cb008f7b3858e16f2073c80b56c94ed3229fa871bbdae310b16c52525ca9f7f30cacf23f3e603faf5daaf6d26809b52f545783b784f808e1538"
 }
