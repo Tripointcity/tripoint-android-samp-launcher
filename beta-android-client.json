@@ -1,10 +1,10 @@
 {
-    "version":  "0.0.0.4",
-    "build":  4,
-    "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/client-v0.0.0.4/Tripoint-City.apk",
-    "sha256":  "769332a74789ff600eb5dcf157fcdb82f88ba01f328cc980e9fd26626285888c",
-    "size":  81045997,
-    "notes":  "Ruangan karakter muncul lengkap, tidak macet lagi saat alt-tab, layar loading bertahan sampai ruangan siap, menu mengisi layar besar",
+    "version":  "0.0.0.5",
+    "build":  5,
+    "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/client-v0.0.0.5/Tripoint-City.apk",
+    "sha256":  "1f22dfeb42b3a4fcf6ebdff948dd7a6b2def32723bee78dad76077fed06824cd",
+    "size":  80528161,
+    "notes":  "Menu lebih ringan, gambar di HP tidak ketarik lagi, pilihan resolusi 1080/720/480, tombol HP lebih besar, dialog tidak bentrok dengan menu pause",
     "force":  true,
-    "signature":  "d6f89b83bc4b7cb008f7b3858e16f2073c80b56c94ed3229fa871bbdae310b16c52525ca9f7f30cacf23f3e603faf5daaf6d26809b52f545783b784f808e1538"
+    "signature":  "8e01483eced0db0225802a8896a9ac8658fa34556b871f4c71a52ae82835c94402d0fbc6e2e236f4c781aa8b17de5c4adf4c98db4d01947fd26acbf26eb5cb2c"
 }
