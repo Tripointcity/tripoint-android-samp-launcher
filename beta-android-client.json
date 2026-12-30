@@ -1,10 +1,10 @@
 {
-    "version":  "0.0.0.5",
-    "build":  5,
-    "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/client-v0.0.0.5/Tripoint-City.apk",
-    "sha256":  "1f22dfeb42b3a4fcf6ebdff948dd7a6b2def32723bee78dad76077fed06824cd",
-    "size":  80528161,
-    "notes":  "Menu lebih ringan, gambar di HP tidak ketarik lagi, pilihan resolusi 1080/720/480, tombol HP lebih besar, dialog tidak bentrok dengan menu pause",
+    "version":  "0.0.0.6",
+    "build":  6,
+    "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/client-v0.0.0.6/Tripoint-City.apk",
+    "sha256":  "6c0bfa45db92cb36dfcc2da6b26967b20c57299e9836ec196db07c9974d0f0de",
+    "size":  80718613,
+    "notes":  "Tampilan menu jeda, settings, dan keybind dirapikan",
     "force":  true,
-    "signature":  "8e01483eced0db0225802a8896a9ac8658fa34556b871f4c71a52ae82835c94402d0fbc6e2e236f4c781aa8b17de5c4adf4c98db4d01947fd26acbf26eb5cb2c"
+    "signature":  "ffeae0616319e7f03e343cb4d91995ae050b4d78db5019142a3a6944657e91cbe0524653b8e1ece7116cf0185b79cb3003c362c36e47f5a7269d3e12b0e27a74"
 }
