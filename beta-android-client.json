@@ -1,10 +1,10 @@
 {
-    "version":  "0.0.0.7",
-    "build":  7,
-    "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/client-v0.0.0.7/Tripoint-City.apk",
-    "sha256":  "bbe382ba85aeac4f2d58a5ccd35655a952364f6ba85fdd960c55e4ad6829c52a",
-    "size":  77907981,
-    "notes":  "FPS dikunci 60 dan lebih stabil, peta lebih mulus, unduhan lebih kecil (radio mobil tidak diunduh)",
+    "version":  "0.0.0.8",
+    "build":  8,
+    "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/client-v0.0.0.8/Tripoint-City.apk",
+    "sha256":  "89e0f5efb69aac6cdc9902672180e0c53f9642084148e0f8177c1f75cb8e4273",
+    "size":  77907985,
+    "notes":  "Client Tripoint City",
     "force":  true,
-    "signature":  "de106a8b43b073e4adca1639c6a5e738e20ed5c9a5d4715168520fb68a72c1ef39ecef93a00c52cd5b1f7cffc9e8a1ba608093cae5497a254530839b4b2dbd44"
+    "signature":  "30b51fdd2f9ee7ddacf7b337a0462c98298274f409b3746ee3c2e05ea3698075b26c36a57d0aae3e049a435512c29b78ef9004dc38a1f08f452fbbb324d9a77a"
 }
