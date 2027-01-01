@@ -1,10 +1,10 @@
 {
-    "version":  "0.0.0.11",
-    "build":  11,
-    "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/client-v0.0.0.11/Tripoint-City.apk",
-    "sha256":  "e317ccda26695b4cca51da809b534520f836d414f7808b492642a66f352c24e6",
-    "size":  64754825,
-    "notes":  "Alamat server baru",
+    "version":  "0.0.0.12",
+    "build":  12,
+    "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/client-v0.0.0.12/Tripoint-City.apk",
+    "sha256":  "0c8ea19e78a095e9eeb092d44ce64ccb113bfcff50e0d3c278942a0190d854f2",
+    "size":  64756617,
+    "notes":  "Android: FPS lebih ringan di HP, catatan performa otomatis di log",
     "force":  true,
-    "signature":  "bf346629f39b5d5006b2538132fcefb34f63eab942792dc357a7831418778f2b63714add68b8b253dd865edc3c83f77c03a71b91007a6f8aca7c7d9fabe3a5dc"
+    "signature":  "e102c54679326c9ca61aaa79b694c15b2e4ca3d33b92a2514a5599114bec7fc5753dc7747f0af603690521fcfc7b752a874883fb548adabee1528ffe9fdaca3c"
 }
