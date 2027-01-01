@@ -1,10 +1,10 @@
 {
-    "version":  "0.0.0.9",
-    "build":  9,
-    "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/client-v0.0.0.9/Tripoint-City.apk",
-    "sha256":  "59503734debac45032933a6a7fdcae2c382e090e132c25c0539a53c0d43a8113",
-    "size":  77937657,
-    "notes":  "Map besar tidak bolong dan tidak goyang lagi, kota disiapkan di balik loading screen, dan perbaikan force close.",
+    "version":  "0.0.0.10",
+    "build":  10,
+    "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/client-v0.0.0.10/Tripoint-City.apk",
+    "sha256":  "6f6728f766e05c3a0ade41f8c73be92d2f1aaf672d5d3ad265fef124326f93f7",
+    "size":  64754361,
+    "notes":  "Lebih ringan: menu, gambar loading, dan film pembuka GTA tidak dimuat lagi. APK lebih kecil. Peta dan menu pause disiapkan saat loading.",
     "force":  true,
-    "signature":  "33def94f2e765f21ac83ab2d34f6eb8e04443070fa7f1bf15dc1f232771e66111c694df7c7a2730cddb1df39094f8ceb4ab19913226b63ec58220d1e5bdcab23"
+    "signature":  "a390c145f6799f7794f80d49476bd64d66c3efc9a97f1208a926aee64ebf7da4119183c135f0b08b5a2a084144c19ed40780d95f22d32cfccd032c2cfb293008"
 }
