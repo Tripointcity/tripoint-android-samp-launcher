@@ -1,10 +1,10 @@
 {
-    "version":  "0.0.0.8",
-    "build":  8,
-    "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/client-v0.0.0.8/Tripoint-City.apk",
-    "sha256":  "89e0f5efb69aac6cdc9902672180e0c53f9642084148e0f8177c1f75cb8e4273",
-    "size":  77907985,
-    "notes":  "Client Tripoint City",
+    "version":  "0.0.0.9",
+    "build":  9,
+    "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/client-v0.0.0.9/Tripoint-City.apk",
+    "sha256":  "59503734debac45032933a6a7fdcae2c382e090e132c25c0539a53c0d43a8113",
+    "size":  77937657,
+    "notes":  "Map besar tidak bolong dan tidak goyang lagi, kota disiapkan di balik loading screen, dan perbaikan force close.",
     "force":  true,
-    "signature":  "30b51fdd2f9ee7ddacf7b337a0462c98298274f409b3746ee3c2e05ea3698075b26c36a57d0aae3e049a435512c29b78ef9004dc38a1f08f452fbbb324d9a77a"
+    "signature":  "33def94f2e765f21ac83ab2d34f6eb8e04443070fa7f1bf15dc1f232771e66111c694df7c7a2730cddb1df39094f8ceb4ab19913226b63ec58220d1e5bdcab23"
 }
