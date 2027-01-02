@@ -1,10 +1,10 @@
 {
-    "version":  "0.0.0.12",
-    "build":  12,
-    "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/client-v0.0.0.12/Tripoint-City.apk",
-    "sha256":  "0c8ea19e78a095e9eeb092d44ce64ccb113bfcff50e0d3c278942a0190d854f2",
-    "size":  64756617,
-    "notes":  "Android: FPS lebih ringan di HP, catatan performa otomatis di log",
+    "version":  "0.0.0.13",
+    "build":  13,
+    "url":  "https://github.com/Tripointcity/tripoint-android-samp-launcher/releases/download/client-v0.0.0.13/Tripoint-City.apk",
+    "sha256":  "0a1dc616c5ea034f1de1ba3462c880d6941f2809309757218df778e54136d4da",
+    "size":  64758309,
+    "notes":  "FPS lebih stabil, terutama di HP: warna layar lebih ringan, resolusi dunia menyesuaikan saat GPU berat, loading menunggu lancar",
     "force":  true,
-    "signature":  "e102c54679326c9ca61aaa79b694c15b2e4ca3d33b92a2514a5599114bec7fc5753dc7747f0af603690521fcfc7b752a874883fb548adabee1528ffe9fdaca3c"
+    "signature":  "9829ba6d96574521f8a0134ceafa506d7970dd1b19e218acb19f617fea626ae43fe1c876a2d984a18fdaec3336852570b24ff3d6a69c6092da7d2b3ca6077aec"
 }
